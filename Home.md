@@ -62,6 +62,15 @@
 * [Grouped models](https://faculty.washington.edu/jonno/SISMIDmaterial/8-Groupedmodels.pdf) presentation by Daniel Simpson
 * [Primer on crashing INLA models](https://avianecologist.com/2018/05/25/a-primer-on-crashing-inla-models/)
 * [Thread on multinomial logit models in Stan](https://github.com/stan-dev/rstanarm/issues/20)
+* [...you might like to give a talk about how priors are useful for modelling spatial data but we certainly would not hold you to that](https://www.birs.ca/workshops/2017/17w5153/files/talk.pdf)
+* [Some topics in inference with `R-INLA`](https://informatique-mia.inrae.fr/reseau-resste/sites/default/files/2020-09/Opitz-TopicsInINLAPractica.pdf)
+* [The AIDS Data Repository](https://adr.unaids.org/en/dataset/)
+* [KP Atlas](https://kpatlas.unaids.org/dashboard)
+* [Bayesian and frequentist approaches to multinomial count models in ecology](https://www.sciencedirect.com/science/article/pii/S157495412030159X)
+* [A tour of regression models for explaining shares](https://www.tse-fr.eu/sites/default/files/TSE/documents/doc/wp/2016/wp_tse_742.pdf)
+* [Bayesian spatial and spatio-temporal approaches to modelling dengue fever: a systematic review](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/172B331C11CDDA3C0A14C667708C248F/S0950268818002807a.pdf/bayesian_spatial_and_spatiotemporal_approaches_to_modelling_dengue_fever_a_systematic_review.pdf)
+* [Dependent Multinomial Models Made Easy: Stick Breaking with the Polya-Gamma Augmentation](https://papers.nips.cc/paper/2015/file/07a4e20a7bbeeb7a736682b26b16ebe8-Paper.pdf)
+* [A tutorial in spatial and spatio-temporal models with `R-INLA`](https://discovery.ucl.ac.uk/id/eprint/1415919/1/Baio_BlaCamBaiRue.pdf)
 
 ## Notes
 
