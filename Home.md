@@ -71,6 +71,7 @@
 * [Bayesian spatial and spatio-temporal approaches to modelling dengue fever: a systematic review](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/172B331C11CDDA3C0A14C667708C248F/S0950268818002807a.pdf/bayesian_spatial_and_spatiotemporal_approaches_to_modelling_dengue_fever_a_systematic_review.pdf)
 * [Dependent Multinomial Models Made Easy: Stick Breaking with the Polya-Gamma Augmentation](https://papers.nips.cc/paper/2015/file/07a4e20a7bbeeb7a736682b26b16ebe8-Paper.pdf)
 * [A tutorial in spatial and spatio-temporal models with `R-INLA`](https://discovery.ucl.ac.uk/id/eprint/1415919/1/Baio_BlaCamBaiRue.pdf)
+* [`makemyprior`](https://arxiv.org/pdf/2105.09712.pdf)
 
 ## Notes
 
