@@ -72,6 +72,7 @@
 * [Dependent Multinomial Models Made Easy: Stick Breaking with the Polya-Gamma Augmentation](https://papers.nips.cc/paper/2015/file/07a4e20a7bbeeb7a736682b26b16ebe8-Paper.pdf)
 * [A tutorial in spatial and spatio-temporal models with `R-INLA`](https://discovery.ucl.ac.uk/id/eprint/1415919/1/Baio_BlaCamBaiRue.pdf)
 * [`makemyprior`](https://arxiv.org/pdf/2105.09712.pdf)
+* [`svydesign`](https://www.rdocumentation.org/packages/survey/versions/4.1-1/topics/svydesign)
 
 ## Notes
 
