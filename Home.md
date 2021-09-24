@@ -73,6 +73,8 @@
 * [A tutorial in spatial and spatio-temporal models with `R-INLA`](https://discovery.ucl.ac.uk/id/eprint/1415919/1/Baio_BlaCamBaiRue.pdf)
 * [`makemyprior`](https://arxiv.org/pdf/2105.09712.pdf)
 * [`svydesign`](https://www.rdocumentation.org/packages/survey/versions/4.1-1/topics/svydesign)
+* [Multinomial to Poisson transformation](https://discourse.mc-stan.org/t/multinomial-to-poisson-transformation/5766)
+* [A tutorial in spatial and spatio-temporal models with `R-INLA`](https://discovery.ucl.ac.uk/id/eprint/1415919/1/Baio_BlaCamBaiRue.pdf)
 
 ## Notes
 
