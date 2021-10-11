@@ -75,6 +75,7 @@
 * [`svydesign`](https://www.rdocumentation.org/packages/survey/versions/4.1-1/topics/svydesign)
 * [Multinomial to Poisson transformation](https://discourse.mc-stan.org/t/multinomial-to-poisson-transformation/5766)
 * [A tutorial in spatial and spatio-temporal models with `R-INLA`](https://discovery.ucl.ac.uk/id/eprint/1415919/1/Baio_BlaCamBaiRue.pdf)
+* https://www.theglobalfund.org/media/9225/fundingmodel_2020-2022allocations_overview_en.pdf
 
 ## Notes
 
