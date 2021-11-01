@@ -82,6 +82,8 @@ Investments](https://www.theglobalfund.org/media/9225/fundingmodel_2020-2022allo
 * [Splines in Stan](https://mc-stan.org/users/documentation/case-studies/splines_in_stan.html)
 * [2025 AIDS targets](https://aidstargets2025.unaids.org/)
 * [Thirty Years of The Network Scale-up Method](https://www.tandfonline.com/doi/full/10.1080/01621459.2021.1935267)
+* [Indicators for monitoring the 2016 Political Declaration on Ending AIDS](https://www.unaids.org/sites/default/files/media_asset/global-aids-monitoring_en.pdf)
+* [End Inequalities. End AIDS. Global AIDS Strategy 2021–2026](https://www.unaids.org/sites/default/files/media_asset/global-AIDS-strategy-2021-2026_en.pdf)
 
 ## Notes
 
