@@ -1,7 +1,7 @@
 ## Improving the estimates for FSW
 
 - Previous estimates from workbook are based upon national estimates of FSW population size. Think about how to integrate these
-* Biases and variation in methodology for key population data which vary by country. Survey estimates have more comparable methodology but depending on KP features (for example proportion in households included in survey sampling frame) may have varying bias. See working paper "Laga - Mapping the population size of female sex worker in countries across sub-Saharan Africa"Math Kernel Library
+* Biases and variation in methodology for key population data which vary by country. Survey estimates have more comparable methodology but depending on KP features (for example proportion in households included in survey sampling frame) may have varying bias. See working paper "Laga - Mapping the population size of female sex worker in countries across sub-Saharan Africa"
 * Survey question "did you have sex in exchange for money or goods" has been critisied. Likely too broad with regard to key population of female sex workers
   * Only the most recent round of DHS has this survey question (change was made in 2013 and started to be implemented in 2015, although this may vary by country with some countries still not using this question). Alternative question regards last three sexual partners
 * Other sources of data about key populations
@@ -34,15 +34,10 @@
 
 - [ ] Analysis of the extent of the differences between the different models e.g. compute maximum difference between (mean) estimates then arrange in decreasing order
 - [ ] Possibility to include covariates
-- [ ] Extend Malawi model by adding more surveys (PHIA and MICS). Could use survey specific intercepts
-- [ ] Fitting model jointly to multiple countries
 - [ ] Should the `utils` scripts be reports? Report to run reports? Report to run report which runs reports?
   - When running an `orderly` report is it possible to create data outside of the draft folder?
   - `run_fitting` is probably best staying as external to `orderly` anyway
   - `pull_naomi_areas` might be better using `orderly_pull_dependencies`
-- [ ] Add other different types of simulated data e.g. spatial structure to `sim_sexbehav` and try to recover
-- [ ] Create individual data that links the `cluster_id` to area by modifying `mwi_data_survey_behav` (currently it's only the aggregate data that is output)
-- [ ] Fit model to Malawi using individual format data. Individual weighted log-likelihood in `R-INLA` might not be possible, see Google group [discussion](https://groups.google.com/g/r-inla-discussion-group/c/Q-STkrFXR0g/m/6PWxRV4tBQ). Could try `TMB`
 
 ## Resources
 
