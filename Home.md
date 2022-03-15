@@ -64,7 +64,7 @@
 * [Overview of the 2020-2022 Allocations and Catalytic 
 Investments](https://www.theglobalfund.org/media/9225/fundingmodel_2020-2022allocations_overview_en.pdf)
 * [`survey` package](https://ftp.acc.umu.se/mirror/CRAN/web/packages/survey/survey.pdf)
-* [UN Inter-agency Group for Child Mortality Estimation](https://childmortality.org/) and their [report](Subnational Under-five Mortality Estimates, 1990–2019)
+* [UN Inter-agency Group for Child Mortality Estimation](https://childmortality.org/) and their report on Subnational Under-five Mortality Estimates, 1990–2019
 * [Splines in Stan](https://mc-stan.org/users/documentation/case-studies/splines_in_stan.html)
 * [2025 AIDS targets](https://aidstargets2025.unaids.org/)
 * [Thirty Years of The Network Scale-up Method](https://www.tandfonline.com/doi/full/10.1080/01621459.2021.1935267)
