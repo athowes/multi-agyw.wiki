@@ -30,15 +30,6 @@
 * [Fully Bayesian benchmarking of small area estimation models](https://sciendo.com/article/10.2478/jos-2020-0010) (Zhang and Bryant, 2020)
   * Zhang and Bryant have quite a few [papers](https://www.bayesiandemography.com/papers) which look interesting
 
-## Misc to-do
-
-- [ ] Analysis of the extent of the differences between the different models e.g. compute maximum difference between (mean) estimates then arrange in decreasing order
-- [ ] Possibility to include covariates
-- [ ] Should the `utils` scripts be reports? Report to run reports? Report to run report which runs reports?
-  - When running an `orderly` report is it possible to create data outside of the draft folder?
-  - `run_fitting` is probably best staying as external to `orderly` anyway
-  - `pull_naomi_areas` might be better using `orderly_pull_dependencies`
-
 ## Resources
 
 * [Which logit to use](https://stats.stackexchange.com/questions/307249/guidance-on-when-to-use-cumulative-vs-stopping-ratio-vs-continuation-ratio-vs) SE question
