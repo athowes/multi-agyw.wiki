@@ -1,6 +1,5 @@
 ## Improving the estimates for FSW
 
-- Previous estimates from workbook are based upon national estimates of FSW population size. Think about how to integrate these
 * Biases and variation in methodology for key population data which vary by country. Survey estimates have more comparable methodology but depending on KP features (for example proportion in households included in survey sampling frame) may have varying bias. See working paper "Laga - Mapping the population size of female sex worker in countries across sub-Saharan Africa"
 * Survey question "did you have sex in exchange for money or goods" has been critisied. Likely too broad with regard to key population of female sex workers
   * Only the most recent round of DHS has this survey question (change was made in 2013 and started to be implemented in 2015, although this may vary by country with some countries still not using this question). Alternative question regards last three sexual partners
@@ -71,13 +70,6 @@ Investments](https://www.theglobalfund.org/media/9225/fundingmodel_2020-2022allo
 * [Indicators for monitoring the 2016 Political Declaration on Ending AIDS](https://www.unaids.org/sites/default/files/media_asset/global-aids-monitoring_en.pdf)
 * [End Inequalities. End AIDS. Global AIDS Strategy 2021–2026](https://www.unaids.org/sites/default/files/media_asset/global-AIDS-strategy-2021-2026_en.pdf)
 * [Constraints in Knorr-Held Type IV](https://groups.google.com/g/r-inla-discussion-group/c/7iML824jdt4/m/aghwGJmEBwAJ)
-
-## Notes
-
-* The 13 AGYW Global Fund priority countries are Botswana, Cameroon, Kenya, Lesotho, Malawi, Mozambique, Namibia, South Africa, Swaziland, Tanzania, Uganda, Zambia and Zimbabwe, from ["The Global Fund measurement framework for adolescents girls and young women programs"](https://www.theglobalfund.org/media/8076/me_adolescentsgirlsandyoungwomenprograms_frameworkmeasurement_en.pdf)
-* Use same model for all countries or select to best model in each country?
-  * Same model for all is a good default, unless something really stands out
-* In which countries, ages or categories are there the greatest changes?
 
 ## Gaussian Markov Kronecker random fields
 
